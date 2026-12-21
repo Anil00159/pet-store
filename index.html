@@ -1,1 +1,2457 @@
-<h1> hello from BMC subjwcr from DMP.... <h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Premium pet shop in Nepal. Find German Shepherds, Pitbulls, Pugs, Tibetan Mastiffs and adorable puppies.">
+<title>PAW PARADISE | Premium Pet Store Nepal</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+:root {
+    --primary: #f47b45;
+    --primary-dark: #d95d2c;
+    --secondary: #24352c;
+    --dark: #17251d;
+    --light: #fffaf5;
+    --cream: #f9eee2;
+    --white: #ffffff;
+    --gray: #777;
+    --border: #eee5dc;
+    --shadow: 0 12px 35px rgba(0,0,0,.07);
+    --radius: 18px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* ANNOUNCEMENT BAR */
+
+.announcement {
+    background: var(--secondary);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    letter-spacing: .5px;
+}
+
+.announcement span {
+    color: #ffae80;
+    font-weight: 800;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: rgba(255,250,245,.96);
+    backdrop-filter: blur(15px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 43px;
+    height: 43px;
+    background: var(--primary);
+    color: white;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    font-size: 20px;
+}
+
+.logo-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo-text span {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.nav-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.nav-icon {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--border);
+    background: white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    position: relative;
+    color: var(--secondary);
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: var(--primary);
+    color: white;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    font-size: 10px;
+    display: grid;
+    place-items: center;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 23px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    padding: 75px 0 85px;
+    background: var(--cream);
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: white;
+    color: var(--primary-dark);
+    padding: 10px 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5.5vw, 72px);
+    line-height: 1.12;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero-description {
+    color: #756e65;
+    line-height: 1.9;
+    font-size: 15px;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 15px 24px;
+    border-radius: 9px;
+    border: none;
+    font-size: 12px;
+    font-weight: 800;
+    transition: .3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: white;
+    border: 1px solid var(--border);
+    color: var(--secondary);
+}
+
+.btn-outline:hover {
+    background: var(--secondary);
+    color: white;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 35px;
+}
+
+.hero-badge {
+    position: absolute;
+    bottom: 25px;
+    left: -25px;
+    background: white;
+    padding: 18px 22px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.hero-badge strong {
+    font-size: 23px;
+    color: var(--primary);
+    display: block;
+}
+
+.hero-badge small {
+    font-size: 11px;
+    color: var(--gray);
+}
+
+/* TRUST SECTION */
+
+.trust-section {
+    background: white;
+    padding: 30px 0;
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.trust-item {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    justify-content: center;
+}
+
+.trust-item i {
+    color: var(--primary);
+    font-size: 24px;
+}
+
+.trust-item strong {
+    font-size: 12px;
+    display: block;
+}
+
+.trust-item small {
+    color: var(--gray);
+    font-size: 10px;
+}
+
+/* SECTION COMMON */
+
+.section {
+    padding: 90px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading small {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+/* CATEGORY */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.category-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 30px 20px;
+    text-align: center;
+    border: 1px solid var(--border);
+    transition: .3s;
+    cursor: pointer;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow);
+}
+
+.category-card i {
+    font-size: 35px;
+    color: var(--primary);
+    margin-bottom: 17px;
+}
+
+.category-card h3 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.category-card p {
+    font-size: 11px;
+    color: var(--gray);
+}
+
+/* PRODUCTS */
+
+.products-section {
+    background: #fff;
+}
+
+.product-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    border: 1px solid var(--border);
+    padding: 10px 17px;
+    background: white;
+    border-radius: 25px;
+    font-size: 11px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--secondary);
+    color: white;
+    border-color: var(--secondary);
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border);
+    padding: 12px 15px;
+    border-radius: 9px;
+    background: white;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 180px;
+    font-size: 12px;
+}
+
+.search-box i {
+    color: var(--gray);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 28px;
+}
+
+.product-card {
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    overflow: hidden;
+    background: white;
+    transition: .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+.product-image {
+    height: 260px;
+    position: relative;
+    overflow: hidden;
+    background: #f5eee7;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.product-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--primary);
+    color: white;
+    padding: 7px 12px;
+    font-size: 9px;
+    font-weight: 800;
+    border-radius: 5px;
+}
+
+.wishlist {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    background: white;
+    border-radius: 50%;
+    color: #777;
+}
+
+.wishlist.liked {
+    color: #e74c3c;
+}
+
+.product-content {
+    padding: 20px;
+}
+
+.product-category {
+    font-size: 9px;
+    color: var(--primary);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin: 8px 0;
+}
+
+.product-description {
+    color: var(--gray);
+    font-size: 11px;
+    line-height: 1.7;
+    min-height: 38px;
+}
+
+.product-rating {
+    color: #e6a33e;
+    font-size: 11px;
+    margin: 12px 0;
+}
+
+.product-rating span {
+    color: var(--gray);
+    margin-left: 5px;
+}
+
+.product-bottom {
+    border-top: 1px solid var(--border);
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-price {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.product-price small {
+    font-size: 10px;
+    color: var(--gray);
+    display: block;
+}
+
+.buy-btn {
+    border: none;
+    background: var(--secondary);
+    color: white;
+    padding: 11px 15px;
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.buy-btn:hover {
+    background: var(--primary);
+}
+
+/* NO RESULTS */
+
+.no-results {
+    display: none;
+    text-align: center;
+    padding: 50px;
+    color: var(--gray);
+    grid-column: 1/-1;
+}
+
+/* ABOUT */
+
+.about-section {
+    background: var(--cream);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-images {
+    position: relative;
+}
+
+.about-images img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.about-content small {
+    color: var(--primary);
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 17px 0;
+}
+
+.about-content p {
+    color: #756e65;
+    line-height: 1.9;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.about-list {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.about-list li {
+    margin: 14px 0;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.about-list i {
+    color: var(--primary);
+    margin-right: 10px;
+}
+
+/* PROCESS */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.process-card {
+    padding: 35px 25px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.process-number {
+    width: 55px;
+    height: 55px;
+    background: var(--cream);
+    color: var(--primary);
+    display: grid;
+    place-items: center;
+    margin: auto auto 20px;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.process-card h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.process-card p {
+    font-size: 11px;
+    color: var(--gray);
+    line-height: 1.8;
+}
+
+/* CTA */
+
+.cta-section {
+    background: var(--secondary);
+    padding: 75px 0;
+    color: white;
+    text-align: center;
+}
+
+.cta-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    color: #c6d0c8;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* FAQ */
+
+.faq-container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--border);
+    padding: 22px 0;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.faq-answer {
+    display: none;
+    padding-top: 15px;
+    color: var(--gray);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #17251d;
+    color: white;
+    padding: 65px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.footer-brand p {
+    color: #a8b1aa;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 20px;
+    max-width: 280px;
+}
+
+.footer h3 {
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 14px;
+    font-size: 11px;
+    color: #a8b1aa;
+}
+
+.footer-links a:hover {
+    color: var(--primary);
+}
+
+.footer-bottom {
+    border-top: 1px solid #34443a;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    color: #a8b1aa;
+    font-size: 10px;
+}
+
+/* WHATSAPP FLOAT */
+
+.whatsapp-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #25d366;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+    z-index: 999;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+    transition: .3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.65);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 18px;
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    border: none;
+    background: none;
+    font-size: 22px;
+}
+
+.modal-content h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 12px;
+}
+
+.modal-content p {
+    color: var(--gray);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* BACK TO TOP */
+
+.back-top {
+    position: fixed;
+    bottom: 95px;
+    right: 30px;
+    background: var(--secondary);
+    color: white;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    display: none;
+    z-index: 900;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px) {
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero-grid,
+    .about-grid {
+        gap: 30px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:700px) {
+    .nav-inner {
+        height: 70px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: white;
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 5%;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero-grid,
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image img {
+        height: 330px;
+    }
+
+    .hero-badge {
+        left: 10px;
+    }
+
+    .trust-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+    .cta-section h2 {
+        font-size: 32px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .product-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-box input {
+        flex: 1;
+    }
+}
+
+@media(max-width:420px) {
+    .logo-text {
+        font-size: 20px;
+    }
+
+    .category-grid {
+        gap: 12px;
+    }
+
+    .category-card {
+        padding: 22px 10px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    <span>PAW PARADISE</span> — Find your new best friend in Nepal!
+</div>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="container nav-inner">
+
+        <a href="#home" class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-paw"></i>
+            </div>
+            <div class="logo-text">
+                PAW<span>PARADISE</span>
+            </div>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">HOME</a>
+            <a href="#categories">CATEGORIES</a>
+            <a href="#pets">OUR PETS</a>
+            <a href="#about">ABOUT US</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+
+        <div class="nav-actions">
+            <a href="#pets" class="nav-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+
+            <a href="#pets" class="nav-icon">
+                <i class="fa-solid fa-heart"></i>
+                <span class="cart-count" id="wishlistCount">0</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                <i class="fa-solid fa-paw"></i>
+                WELCOME TO PAW PARADISE
+            </div>
+
+            <h1>
+                Your New Best Friend
+                <span>Is Waiting.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover adorable puppies and beautiful dog breeds.
+                Find a loving companion and make your home happier.
+                Your journey towards unconditional love starts here.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#pets" class="btn btn-primary">
+                    Explore Pets
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#about" class="btn btn-outline">
+                    Discover More
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1000&q=85"
+                alt="Beautiful golden dog"
+            >
+
+            <div class="hero-badge">
+                <strong>100%</strong>
+                <small>Love & Care First</small>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust-section">
+    <div class="container trust-grid">
+
+        <div class="trust-item">
+            <i class="fa-solid fa-shield-dog"></i>
+            <div>
+                <strong>Responsible Adoption</strong>
+                <small>Animal welfare first</small>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <i class="fa-solid fa-heart"></i>
+            <div>
+                <strong>Healthy Pets</strong>
+                <small>Health records available</small>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <i class="fa-solid fa-user-doctor"></i>
+            <div>
+                <strong>Care Guidance</strong>
+                <small>Pet care information</small>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <i class="fa-solid fa-headset"></i>
+            <div>
+                <strong>Customer Support</strong>
+                <small>WhatsApp assistance</small>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section" id="categories">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <small>EXPLORE OUR COLLECTION</small>
+            <h2>Find Your Perfect Companion</h2>
+            <p>Explore different breeds and discover the one you love.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card" data-filter="large">
+                <i class="fa-solid fa-dog"></i>
+                <h3>Large Breeds</h3>
+                <p>Strong and loyal companions</p>
+            </div>
+
+            <div class="category-card" data-filter="small">
+                <i class="fa-solid fa-paw"></i>
+                <h3>Small Breeds</h3>
+                <p>Little bundles of happiness</p>
+            </div>
+
+            <div class="category-card" data-filter="guard">
+                <i class="fa-solid fa-shield-dog"></i>
+                <h3>Guard Dogs</h3>
+                <p>Protective and intelligent</p>
+            </div>
+
+            <div class="category-card" data-filter="puppy">
+                <i class="fa-solid fa-heart"></i>
+                <h3>Adorable Puppies</h3>
+                <p>Young and playful friends</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- PET PRODUCTS -->
+<section class="section products-section" id="pets">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <small>OUR PET COLLECTION</small>
+            <h2>Meet Your New Friend</h2>
+            <p>Explore our featured breeds and enquire about availability.</p>
+        </div>
+
+        <div class="product-toolbar">
+
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="all">
+                    All Pets
+                </button>
+
+                <button class="filter-btn" data-filter="large">
+                    Large Breeds
+                </button>
+
+                <button class="filter-btn" data-filter="small">
+                    Small Breeds
+                </button>
+
+                <button class="filter-btn" data-filter="guard">
+                    Guard Dogs
+                </button>
+
+                <button class="filter-btn" data-filter="puppy">
+                    Puppies
+                </button>
+
+            </div>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="petSearch"
+                    placeholder="Search your favourite breed..."
+                >
+                <i class="fa-solid fa-search"></i>
+            </div>
+
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+            <!-- GERMAN SHEPHERD -->
+            <div class="product-card" data-category="large guard">
+
+                <div class="product-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?auto=format&fit=crop&w=800&q=85"
+                        alt="German Shepherd"
+                    >
+
+                    <span class="product-label">POPULAR</span>
+
+                    <button class="wishlist" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">Large Breed</span>
+
+                    <h3>German Shepherd</h3>
+
+                    <p class="product-description">
+                        Intelligent, loyal, confident and protective.
+                        A wonderful companion with proper training.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★ <span>Excellent companion</span>
+                    </div>
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+                            Rs. 25,000
+                            <small>Illustrative starting price</small>
+                        </div>
+
+                        <button class="buy-btn"
+                            onclick="buyPet('German Shepherd','25000')">
+                            ENQUIRE
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- PITBULL -->
+            <div class="product-card" data-category="large">
+
+                <div class="product-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1598133894008-61f7fdb8cc3a?auto=format&fit=crop&w=800&q=85"
+                        alt="Pitbull dog"
+                    >
+
+                    <span class="product-label">FEATURED</span>
+
+                    <button class="wishlist" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">Medium / Large Breed</span>
+
+                    <h3>Pitbull</h3>
+
+                    <p class="product-description">
+                        Muscular, energetic and affectionate.
+                        Needs responsible ownership and socialisation.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★ <span>Active companion</span>
+                    </div>
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+                            Rs. 20,000
+                            <small>Illustrative starting price</small>
+                        </div>
+
+                        <button class="buy-btn"
+                            onclick="buyPet('Pitbull','20000')">
+                            ENQUIRE
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- PUG -->
+            <div class="product-card" data-category="small">
+
+                <div class="product-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=800&q=85"
+                        alt="Cute pug dog"
+                    >
+
+                    <span class="product-label">CUTE PICK</span>
+
+                    <button class="wishlist" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">Small Breed</span>
+
+                    <h3>Pug</h3>
+
+                    <p class="product-description">
+                        Friendly, charming and playful.
+                        Needs special attention to breathing and heat.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★ <span>Lovely companion</span>
+                    </div>
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+                            Rs. 18,000
+                            <small>Illustrative starting price</small>
+                        </div>
+
+                        <button class="buy-btn"
+                            onclick="buyPet('Pug','18000')">
+                            ENQUIRE
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- TIBETAN MASTIFF -->
+            <div class="product-card" data-category="large guard">
+
+                <div class="product-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?auto=format&fit=crop&w=800&q=85"
+                        alt="Large fluffy dog"
+                    >
+
+                    <span class="product-label">PREMIUM</span>
+
+                    <button class="wishlist" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">Giant Breed</span>
+
+                    <h3>Tibetan Mastiff</h3>
+
+                    <p class="product-description">
+                        Majestic, independent and protective.
+                        Requires experienced ownership and plenty of space.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★ <span>Majestic breed</span>
+                    </div>
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+                            Rs. 80,000
+                            <small>Illustrative starting price</small>
+                        </div>
+
+                        <button class="buy-btn"
+                            onclick="buyPet('Tibetan Mastiff','80000')">
+                            ENQUIRE
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- GOLDEN RETRIEVER -->
+            <div class="product-card" data-category="large">
+
+                <div class="product-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1633722715463-d30f4f325e24?auto=format&fit=crop&w=800&q=85"
+                        alt="Golden Retriever"
+                    >
+
+                    <span class="product-label">FAMILY FAVOURITE</span>
+
+                    <button class="wishlist" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">Large Breed</span>
+
+                    <h3>Golden Retriever</h3>
+
+                    <p class="product-description">
+                        Gentle, friendly and intelligent.
+                        Great for active families and companionship.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★ <span>Friendly personality</span>
+                    </div>
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+                            Rs. 30,000
+                            <small>Illustrative starting price</small>
+                        </div>
+
+                        <button class="buy-btn"
+                            onclick="buyPet('Golden Retriever','30000')">
+                            ENQUIRE
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- LABRADOR -->
+            <div class="product-card" data-category="large">
+
+                <div class="product-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1591769225440-811ad7d6eab2?auto=format&fit=crop&w=800&q=85"
+                        alt="Labrador Retriever"
+                    >
+
+                    <span class="product-label">POPULAR</span>
+
+                    <button class="wishlist" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">Large Breed</span>
+
+                    <h3>Labrador Retriever</h3>
+
+                    <p class="product-description">
+                        Playful, outgoing and affectionate.
+                        An excellent breed for an active household.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★ <span>Family companion</span>
+                    </div>
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+                            Rs. 22,000
+                            <small>Illustrative starting price</small>
+                        </div>
+
+                        <button class="buy-btn"
+                            onclick="buyPet('Labrador Retriever','22000')">
+                            ENQUIRE
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- BEAGLE -->
+            <div class="product-card" data-category="small">
+
+                <div class="product-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1505628346881-b72b27e84530?auto=format&fit=crop&w=800&q=85"
+                        alt="Beagle dog"
+                    >
+
+                    <span class="product-label">ADORABLE</span>
+
+                    <button class="wishlist" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">Small / Medium Breed</span>
+
+                    <h3>Beagle</h3>
+
+                    <p class="product-description">
+                        Curious, cheerful and sociable.
+                        Enjoys exercise, play and family activities.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★ <span>Playful friend</span>
+                    </div>
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+                            Rs. 20,000
+                            <small>Illustrative starting price</small>
+                        </div>
+
+                        <button class="buy-btn"
+                            onclick="buyPet('Beagle','20000')">
+                            ENQUIRE
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- PUPPY -->
+            <div class="product-card" data-category="puppy small">
+
+                <div class="product-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=85"
+                        alt="Cute puppy"
+                    >
+
+                    <span class="product-label">BABY PUPPY</span>
+
+                    <button class="wishlist" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">Puppy Collection</span>
+
+                    <h3>Beautiful Puppy</h3>
+
+                    <p class="product-description">
+                        Adorable young companion.
+                        Breed, age and health details confirmed before purchase.
+                    </p>
+
+                    <div class="product-rating">
+                        ★★★★★ <span>Little happiness</span>
+                    </div>
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+                            Rs. 8,000
+                            <small>Illustrative starting price</small>
+                        </div>
+
+                        <button class="buy-btn"
+                            onclick="buyPet('Beautiful Puppy','8000')">
+                            ENQUIRE
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="no-results" id="noResults">
+                <i class="fa-solid fa-dog" style="font-size:40px"></i>
+                <h3>No pets found!</h3>
+                <p>Try searching another breed.</p>
+            </div>
+
+        </div>
+
+        <p style="text-align:center;color:#888;font-size:11px;margin-top:30px;line-height:1.8">
+            Note: Prices shown are sample estimates in NPR, not verified live offers.
+            Actual prices, availability, breed, age and health records must be confirmed.
+        </p>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-images">
+
+            <img
+                src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1000&q=85"
+                alt="Dogs enjoying their time"
+            >
+
+        </div>
+
+        <div class="about-content">
+
+            <small>ABOUT PAW PARADISE</small>
+
+            <h2>More Than Pets, They're Family.</h2>
+
+            <p>
+                At Paw Paradise, we believe that every pet deserves
+                a loving home. Our goal is to help people find the
+                right companion while promoting responsible pet ownership.
+            </p>
+
+            <p>
+                We encourage customers to verify vaccination records,
+                veterinary health checks, age and breeder information
+                before making a decision.
+            </p>
+
+            <ul class="about-list">
+
+                <li>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Responsible pet ownership
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Transparent health information
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Guidance for new pet parents
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Animal welfare comes first
+                </li>
+
+            </ul>
+
+            <a href="#contact" class="btn btn-primary">
+                Contact Us
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROCESS -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <small>SIMPLE PROCESS</small>
+            <h2>How To Get Your New Friend</h2>
+            <p>Three simple steps to start your journey.</p>
+        </div>
+
+        <div class="process-grid">
+
+            <div class="process-card">
+
+                <div class="process-number">01</div>
+
+                <h3>Choose Your Breed</h3>
+
+                <p>
+                    Explore our pet collection and select the
+                    breed that matches your lifestyle.
+                </p>
+
+            </div>
+
+            <div class="process-card">
+
+                <div class="process-number">02</div>
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    Send your enquiry through WhatsApp and
+                    discuss availability, price and health details.
+                </p>
+
+            </div>
+
+            <div class="process-card">
+
+                <div class="process-number">03</div>
+
+                <h3>Welcome Home</h3>
+
+                <p>
+                    Complete the necessary checks and arrangements
+                    before welcoming your new companion.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+
+    <div class="container">
+
+        <h2>Ready To Find Your Best Friend?</h2>
+
+        <p>
+            Your perfect companion could be just one message away.
+        </p>
+
+        <a
+            href="https://wa.me/0000000000"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-primary"
+        >
+            <i class="fa-brands fa-whatsapp"></i>
+            Chat With Us
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>HAVE QUESTIONS?</small>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <p>Everything you should know before getting a pet.</p>
+
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+
+                <div class="faq-question">
+                    How can I enquire about a dog?
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    Click the enquiry button on your favourite pet.
+                    You will be redirected to WhatsApp with the pet
+                    name and sample price included in the message.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <div class="faq-question">
+                    Are the prices fixed?
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    No. The prices displayed on this demo website are
+                    illustrative estimates in Nepalese Rupees.
+                    Confirm actual prices and availability directly.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <div class="faq-question">
+                    Can I check the puppy before purchasing?
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    Yes. Arrange an in-person visit where possible.
+                    Check the puppy's health, vaccination history,
+                    living conditions and veterinary records.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <div class="faq-question">
+                    What documents should I check?
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    Ask for vaccination records, veterinary health
+                    information, age details and breeder information.
+                    Never purchase a puppy without checking its welfare.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <div class="faq-question">
+                    What is the minimum age for a puppy?
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    Puppies should generally stay with their mother
+                    and littermates until at least eight weeks of age.
+                    Always check veterinary guidance and local requirements.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact" style="background:#f9eee2">
+
+    <div class="container" style="text-align:center">
+
+        <div class="section-heading">
+
+            <small>GET IN TOUCH</small>
+
+            <h2>Let's Talk About Your New Friend</h2>
+
+            <p>
+                Have questions about a breed, availability or price?
+                Send us a WhatsApp message.
+            </p>
+
+        </div>
+
+        <a
+            href="https://wa.me/0000000000?text=Hello%20Paw%20Paradise%2C%20I%20want%20to%20know%20about%20your%20available%20pets."
+            target="_blank"
+            rel="noopener"
+            class="btn btn-primary"
+        >
+            <i class="fa-brands fa-whatsapp"></i>
+            Message Us On WhatsApp
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-paw"></i>
+                    </div>
+
+                    <div class="logo-text" style="color:white">
+                        PAW<span>PARADISE</span>
+                    </div>
+
+                </a>
+
+                <p>
+                    Helping people discover loving companions.
+                    Because pets make life more beautiful.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#home">Home</a></li>
+
+                    <li><a href="#categories">Categories</a></li>
+
+                    <li><a href="#pets">Our Pets</a></li>
+
+                    <li><a href="#about">About Us</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Pet Collection</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#pets">German Shepherd</a></li>
+
+                    <li><a href="#pets">Pitbull</a></li>
+
+                    <li><a href="#pets">Pug</a></li>
+
+                    <li><a href="#pets">Tibetan Mastiff</a></li>
+
+                    <li><a href="#pets">Puppies</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Contact Information</h3>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Nepal
+                    </li>
+
+                    <li>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        WhatsApp Enquiries
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        Contact through WhatsApp
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Paw Paradise. All Rights Reserved.</p>
+
+            <p>Made with <i class="fa-solid fa-heart" style="color:#f47b45"></i> for pet lovers.</p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a
+    href="https://wa.me/0000000000"
+    target="_blank"
+    rel="noopener"
+    class="whatsapp-float"
+    aria-label="Chat on WhatsApp"
+>
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- PET MODAL -->
+<div class="modal" id="petModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="modalClose">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2>Pet Enquiry</h2>
+
+        <p id="modalDescription">
+            Contact us for more information.
+        </p>
+
+        <a
+            href="#"
+            id="modalWhatsApp"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-primary"
+            style="width:100%"
+        >
+            <i class="fa-brands fa-whatsapp"></i>
+            Continue To WhatsApp
+        </a>
+
+    </div>
+
+</div>
+
+<script>
+
+/* ==========================================
+   PAW PARADISE JAVASCRIPT
+========================================== */
+
+/* WHATSAPP CONFIGURATION */
+
+const WHATSAPP_NUMBER = "0000000000";
+
+/* MOBILE NAVIGATION */
+
+$("#menuToggle").on("click", function() {
+
+    $("#navLinks").toggleClass("show");
+
+    const icon = $(this).find("i");
+
+    if ($("#navLinks").hasClass("show")) {
+
+        icon.removeClass("fa-bars");
+
+        icon.addClass("fa-xmark");
+
+    } else {
+
+        icon.removeClass("fa-xmark");
+
+        icon.addClass("fa-bars");
+
+    }
+
+});
+
+/* CLOSE MOBILE MENU */
+
+$(".nav-links a").on("click", function() {
+
+    $("#navLinks").removeClass("show");
+
+    $("#menuToggle i")
+        .removeClass("fa-xmark")
+        .addClass("fa-bars");
+
+});
+
+/* PRODUCT FILTER */
+
+let currentFilter = "all";
+
+function filterProducts() {
+
+    const searchValue = $("#petSearch").val().toLowerCase();
+
+    let visibleCount = 0;
+
+    $(".product-card").each(function() {
+
+        const card = $(this);
+
+        const categories = card.attr("data-category");
+
+        const title = card.find("h3").text().toLowerCase();
+
+        const description = card.find(".product-description")
+            .text().toLowerCase();
+
+        const matchesFilter =
+            currentFilter === "all" ||
+            categories.split(" ").includes(currentFilter);
+
+        const matchesSearch =
+            title.includes(searchValue) ||
+            description.includes(searchValue);
+
+        if (matchesFilter && matchesSearch) {
+
+            card.fadeIn(200);
+
+            visibleCount++;
+
+        } else {
+
+            card.hide();
+
+        }
+
+    });
+
+    if (visibleCount === 0) {
+
+        $("#noResults").show();
+
+    } else {
+
+        $("#noResults").hide();
+
+    }
+
+}
+
+/* FILTER BUTTONS */
+
+$(".filter-btn").on("click", function() {
+
+    $(".filter-btn").removeClass("active");
+
+    $(this).addClass("active");
+
+    currentFilter = $(this).data("filter");
+
+    filterProducts();
+
+});
+
+/* CATEGORY CLICK */
+
+$(".category-card").on("click", function() {
+
+    currentFilter = $(this).data("filter");
+
+    $(".filter-btn").removeClass("active");
+
+    $(".filter-btn[data-filter='" + currentFilter + "']")
+        .addClass("active");
+
+    $("#petSearch").val("");
+
+    filterProducts();
+
+    $("html, body").animate({
+
+        scrollTop: $("#pets").offset().top - 80
+
+    }, 600);
+
+});
+
+/* SEARCH */
+
+$("#petSearch").on("input", function() {
+
+    filterProducts();
+
+});
+
+/* PET ENQUIRY */
+
+function buyPet(name, price) {
+
+    const message =
+        "Hello Paw Paradise! 🐾\n\n" +
+        "I am interested in: " + name + "\n" +
+        "Displayed sample price: NPR " + price + "\n\n" +
+        "Please share the actual price, availability, age, " +
+        "vaccination details and health records.";
+
+    const whatsappLink =
+        "https://wa.me/" +
+        WHATSAPP_NUMBER +
+        "?text=" +
+        encodeURIComponent(message);
+
+    $("#modalDescription").html(
+
+        "<strong>Selected Pet:</strong> " + name +
+        "<br><br>" +
+        "<strong>Displayed Sample Price:</strong> NPR " + price +
+        "<br><br>" +
+        "You will be redirected to WhatsApp to discuss availability and details."
+
+    );
+
+    $("#modalWhatsApp").attr("href", whatsappLink);
+
+    $("#petModal").css("display", "flex");
+
+}
+
+/* CLOSE MODAL */
+
+$("#modalClose").on("click", function() {
+
+    $("#petModal").fadeOut(200);
+
+});
+
+/* CLOSE MODAL OUTSIDE */
+
+$("#petModal").on("click", function(event) {
+
+    if (event.target === this) {
+
+        $(this).fadeOut(200);
+
+    }
+
+});
+
+/* WISHLIST */
+
+let wishlist = 0;
+
+$(".wishlist").on("click", function() {
+
+    const button = $(this);
+
+    const icon = button.find("i");
+
+    if (button.hasClass("liked")) {
+
+        button.removeClass("liked");
+
+        icon.removeClass("fa-solid");
+
+        icon.addClass("fa-regular");
+
+        wishlist--;
+
+    } else {
+
+        button.addClass("liked");
+
+        icon.removeClass("fa-regular");
+
+        icon.addClass("fa-solid");
+
+        wishlist++;
+
+    }
+
+    $("#wishlistCount").text(wishlist);
+
+});
+
+/* FAQ ACCORDION */
+
+$(".faq-question").on("click", function() {
+
+    const answer = $(this).next(".faq-answer");
+
+    const icon = $(this).find("i");
+
+    $(".faq-answer").not(answer).slideUp(250);
+
+    $(".faq-question i")
+        .not(icon)
+        .removeClass("fa-minus")
+        .addClass("fa-plus");
+
+    answer.slideToggle(250);
+
+    if (icon.hasClass("fa-plus")) {
+
+        icon.removeClass("fa-plus");
+
+        icon.addClass("fa-minus");
+
+    } else {
+
+        icon.removeClass("fa-minus");
+
+        icon.addClass("fa-plus");
+
+    }
+
+});
+
+/* BACK TO TOP */
+
+$(window).on("scroll", function() {
+
+    if ($(this).scrollTop() > 400) {
+
+        $("#backTop").fadeIn(200);
+
+    } else {
+
+        $("#backTop").fadeOut(200);
+
+    }
+
+});
+
+/* BACK TO TOP CLICK */
+
+$("#backTop").on("click", function() {
+
+    $("html, body").animate({
+
+        scrollTop: 0
+
+    }, 600);
+
+});
+
+/* SMOOTH SCROLL */
+
+$('a[href^="#"]').on("click", function(event) {
+
+    const target = $(this).attr("href");
+
+    if (target && target.length > 1 && $(target).length) {
+
+        event.preventDefault();
+
+        $("html, body").animate({
+
+            scrollTop: $(target).offset().top - 75
+
+        }, 600);
+
+    }
+
+});
+
+/* IMAGE ERROR HANDLING */
+
+$("img").on("error", function() {
+
+    $(this).attr(
+
+        "src",
+
+        "https://placehold.co/800x600/f9eee2/24352c?text=Paw+Paradise"
+
+    );
+
+});
+
+/* INITIALIZATION */
+
+$(document).ready(function() {
+
+    console.log("Paw Paradise website initialized.");
+
+    filterProducts();
+
+});
+
+</script>
+
+</body>
+</html>
